@@ -1,0 +1,7 @@
+{
+  "name": "AI Translator Pro",
+  "description": "A modern, AI-powered translator application with features like voice input, text-to-speech, phonetic transcription, and image generation for translated words. Styled with a sleek, macOS-inspired design.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
